@@ -1,0 +1,48 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AITZAZ</title>
+ </head>
+ <body>
+   <h1>My arrays methods</h1>
+    <button onclick="array()">open</button>
+   <p id="result">
+
+   </p>
+
+    <script>
+      function array()
+      {
+         let numbers=[23,45,78,98]
+         let output=" ";
+         numbers.push(990);
+         output += "This is tha array after push(990)"+ numbers +"<br>";
+
+           numbers.pop();
+         output += "This is tha array after pop()"+ numbers +"<br>";
+
+         
+           numbers.unshift();
+         output += "This is tha array after unshift()"+ numbers +"<br>";
+
+              numbers.shift();
+         output += "This is tha array after shift()"+ numbers +"<br>"
+
+         let squared=numbers.map(x=>x*x);
+         output += "squared values (map)" + squared +"<br>";
+         
+         let filtered =numbers.filter(x=> x>20);
+             output += "filterd values" + filtered +"<br>";
+
+             let sorted=numbers.reverse();
+             output += "reversed array " + sorted +"<br>";
+
+             document.getElementById("result").innerHTML=output;
+        
+      }
+
+    </script>
+ </body>
+ </html>
